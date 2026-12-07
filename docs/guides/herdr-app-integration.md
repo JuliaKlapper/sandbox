@@ -4,6 +4,9 @@ Run [Herdr Core (`hc`)](https://herdr.dev/) safely inside Sandbox sessions and v
 
 ![Nested Sandbox subagents and background jobs in the Herdr App Agents sidebar](herdr-app-integration/agents-sidebar.png)
 
+This guide requires Sandbox 0.75.0 or later for `[[hooks]]` and `sandbox status --session`.
+Check your version with `sandbox --version` and see [Updates](../UPDATES.md) to update.
+
 ## Quick setup with a coding agent
 
 Choose how to run your coding agent during setup:
